@@ -1,0 +1,4 @@
+gtts
+librosa
+soundfile
+numpy
